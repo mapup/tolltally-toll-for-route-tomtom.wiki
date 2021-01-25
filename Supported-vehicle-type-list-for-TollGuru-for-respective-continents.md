@@ -1,4 +1,7 @@
 ## Here's a continent wise list of supported vehicle type in [TollGuru](https://tollguru.com/developers/docs/#vehicle-types):
+
+Any of following can be given as value to **vehicleType** argument. By default it's **2AxlesAuto**.
+
 <details>
   <summary><b>North America</b></summary>
 
@@ -118,3 +121,5 @@
 |RV towing 2-axle trailer|4AxlesRv|
 |Motorcycle|2AxlesMotorcycle|
 </details>
+
+
