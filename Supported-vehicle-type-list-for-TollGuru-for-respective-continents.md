@@ -1,4 +1,3 @@
-# Welcome to the toll-tomtom wiki!
 ## Here's a continent wise list of supported vehicle type in [TollGuru](https://tollguru.com/developers/docs/#vehicle-types):
 <details>
   <summary><b>North America</b></summary>
