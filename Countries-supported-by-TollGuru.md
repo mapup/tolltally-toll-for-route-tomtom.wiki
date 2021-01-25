@@ -39,7 +39,7 @@
   <summary><b>Latin America</b></summary>
 
 * Peru
-*Colombia
-*Argentina
-*Chile
+* Colombia
+* Argentina
+* Chile
 </details>
