@@ -1,12 +1,12 @@
-## Here's a continent wise list of supported vehicle type in [TollGuru](https://tollguru.com/developers/docs/#vehicle-types):
+## Here's a country wise list of supported vehicle type in [TollGuru](https://tollguru.com/developers/docs/#vehicle-types):
 
 Any of following can be given as value to **vehicleType** argument. By default it's **2AxlesAuto**.
 
 <details>
-  <summary><b>North America</b></summary>
+  <summary><b>North America</b>-United States, Canada, Mexico</summary>
 
 | Description    | vehicleType |
-| :-----------: | :-----------: |
+|-----------|-----------|
 |Car, SUV or Pickup truck|2AxlesAuto|
 |Car, SUV or Pickup truck towing 1-axle trailer|3AxlesAuto|
 |Car, SUV or Pickup truck towing 2-axle trailer|4AxlesAuto|
@@ -37,10 +37,10 @@ Any of following can be given as value to **vehicleType** argument. By default i
 </details>
 
 <details>
-  <summary><b>Australia</b></summary>
+  <summary><b>Australia</b>-Australia</summary>
 
 | Description    | vehicleType |
-| :-----------: | :-----------: |
+|-----------|-----------|
 |Car, SUV|Car|
 |Car towing trailer (length<12.5 meter & height <2 meter)|CarTrailerCatA|
 |Car towing trailer (length>12.5 meter & height >2 meter)|CarTrailerCatB|
@@ -59,10 +59,10 @@ Any of following can be given as value to **vehicleType** argument. By default i
 </details>
 
 <details>
-  <summary><b>Europe</b></summary>
+  <summary><b>Europe</b>-UK, France, Spain, Portugal, Ireland, Netherlands, Denmark, Norway, Sweden, Italy, Germany</summary>
 
 | Description    | vehicleType |
-| :-----------: | :-----------: |
+|-----------|-----------|
 |Car, SUV|2AxlesAuto|
 |Car, SUV towing 1-axle trailer|3AxlesAuto|
 |Car, SUV towing 2-axle trailer|4AxlesAuto|
@@ -83,10 +83,10 @@ Any of following can be given as value to **vehicleType** argument. By default i
 </details>
 
 <details>
-  <summary><b>Asia</b></summary>
+  <summary><b>Asia</b>-India</summary>
 
 | Description    | vehicleType |
-| :-----------: | :-----------: |
+|-----------|-----------|
 |Car, Jeep, Van, SUV|2AxlesAuto|
 |Bike|2AxlesMoto|
 |Pickup truck, Light Commercial Vehicles|2AxlesLCV|
@@ -101,10 +101,10 @@ Any of following can be given as value to **vehicleType** argument. By default i
 </details>
 
 <details>
-  <summary><b>Latin America</b></summary>
+  <summary><b>Latin America</b>-Peru, Colombia, Argentina, Chile</summary>
 
 | Description    | vehicleType |
-| :-----------: | :-----------: |
+|-----------|-----------|
 |Car, SUV or Pickup truck|2AxlesAuto|
 |Car, SUV or Pickup truck towing 1-axle trailer|3AxlesAuto|
 |Car, SUV or Pickup truck towing 2-axle trailer|4AxlesAuto|
