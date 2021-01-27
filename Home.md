@@ -1,4 +1,4 @@
-# Welcome to the [TollGuru toll-tomtom](httpsgithub.commapuptoll-tomtom) wiki!
+# Welcome to the [TollGuru toll-tomtom](https://github.com/mapup/toll-tomtom) wiki!
 </br>
 
 ## Table of content
