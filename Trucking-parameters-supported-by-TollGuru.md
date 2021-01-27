@@ -13,4 +13,4 @@ These parameter can be passed in <b>truck</b> argument .
 
 <br/>
 
-Explore moretrucking parameters [here](https://dev.api.tollguru.com/calc/documentation#tag/Tolls-between-Origin-destination-waypoints/paths/~1here/post)
+Explore more trucking parameters [here](https://dev.api.tollguru.com/calc/documentation#tag/Tolls-between-Origin-destination-waypoints/paths/~1here/post)
