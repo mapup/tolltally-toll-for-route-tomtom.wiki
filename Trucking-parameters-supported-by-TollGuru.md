@@ -1,4 +1,4 @@
-## List of [trucking parameters]() supported by TollGuru
+## List of trucking parameters supported by TollGuru
 </br>
 
 These parameter can be passed in <b>truck</b> argument .
